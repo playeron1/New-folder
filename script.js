@@ -50,7 +50,8 @@ function renderGoals() {
         width: ${percent}%;
         background: green;
         border-radius: 10px;
-        margin: 10px;
+        margin: 0px;
+        padding:5px;
       "></div>
     `;
 
