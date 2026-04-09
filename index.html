@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="tracker-container">
+      <div class="sidebar left">
+        <h1>Hi 👋</h1>
+        <ul id="sidebar-ui">
+          <li>Dashboard</li>
+          <li>Insights</li>
+          <li>Calendar</li>
+          <li>Badges</li>
+          <li>Settings</li>
+        </ul>
+        <div class="bottom-card">
+          <div class="toggle">
+            <label class="switch" id="toggle-switch">
+              <input type="checkbox" checked />
+              <span class="slider round"></span>
+            </label>
+          </div>
+          <div class="mode"><span>Dark</span></div>
+        </div>
+        <div class="acc-info">
+          <h3>Krish</h3>
+        </div>
+      </div>
+
+      <div class="dashboard right">
+        <div class="top-bar">
+          <div class="top-left">
+            <h1>Dashboard</h1>
+          </div>
+          <div class="top-right">
+            <input
+              type="text"
+              name=""
+              id="search-bar"
+              placeholder="Search goals"
+            />
+            <button type="button">bell image to add</button>
+          </div>
+        </div>
+        <div class="main-content">
+          <div class="main-left">
+            <div class="main-left-title">
+              <h1>Daily rituals</h1>
+              <span>80% Done</span>
+            </div>
+            <div class="content-card">
+              <div class="content-card-line">
+                <p id="goal-img">goal image</p>
+                <div class="goal-card-center">
+                  <p id="goal-name">Hydrate</p>
+                  <p id="goal-qty">0L/3L Target</p>
+                </div>
+                <p id="fire-image">fire image</p>
+              </div>
+              <p id="goal-progress"></p>
+            </div>
+            <div class="content-card">
+              <div class="content-card-line">
+                <p id="goal-img">goal image</p>
+                <div class="goal-card-center">
+                  <p id="goal-name">Hydrate</p>
+                  <p id="goal-qty">0L/3L Target</p>
+                </div>
+                <p id="fire-image">fire image</p>
+              </div>
+              <p id="goal-progress"></p>
+            </div>
+            <div class="content-card">
+              <div id="goals-container"></div>
+              </div>
+              <p class="goal-progress"></p>
+            </div>
+          </div>
+          <div class="middle-content">
+            <div class="percent-chart">
+              <p>75%</p>
+              <p>Today's Focus</p>
+              <p>4 out of 6 completed</p>
+            </div>
+            <div class="streak-card">
+              <p>fire image</p>
+              <p>
+                24 <br />
+                Days Streak
+              </p>
+              <p>Personal Best</p>
+            </div>
+            <div class="energy-flow-chart">barchart</div>
+          </div>
+          <div class="right-card">
+            <button>+ Add new Goal</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
